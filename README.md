@@ -63,14 +63,20 @@ On the third scoring line, **“He's heating up!”** lights a flame around the 
 
 The **Scorebook** opens on Points. Press **A** to compare Words solved, and use **Left / Right** to change the mode or time limit. Daily and weekly contests bank points on each submitted line. Marathon and Time Attack keep your highest run totals.
 
-![Three consecutive scoring lines light a flame around the selected key](verification/streak.gif)
+Greg submits **CRANE**, **STARE** and **FIELD** in Marathon. The third guess brings his total to 53 and lights the selected key.
+
+<img src="verification/streak.gif" width="320" alt="Greg earns 10, 13 and 30 points on consecutive guesses. The third triggers the heating-up message and a flame around the D key.">
 
 <details>
 <summary>Secret mode — unlock and rules</summary>
 
 Solve ten words in ordinary **Time Attack** on one profile to permanently unlock **Wordle Kombat**. Wins from 5-, 10-, and 15-minute runs all count, including runs you leave early. If you upgrade an older save, the game credits the sum of that profile’s three recorded Time Attack bests, up to ten. Press **B** on the title screen while that profile is active, or choose **Wordle Kombat** from its game menu.
 
+<img src="verification/wordle-kombat-unlock.gif" width="320" alt="Greg solves his tenth Time Attack word, sees Wordle Kombat open, then presses B on the title screen to enter the new mode.">
+
 Pick a time limit and watch the marine in the sidebar. He starts with **3 HP**. An accepted guess with five **Absent** tiles costs 1 HP. Any **Misplaced** or **Correct** tile heals 1 HP, up to 3, even if the clue earned no new points. Health carries into the next word. At zero, the run ends immediately. Rejected guesses cost neither health nor a turn.
+
+<img src="verification/wordle-kombat-game-over.gif" width="320" alt="Three accepted guesses with five Absent tiles each drain the marine’s three health points and end the run.">
 
 The clock runs **1.25% faster**. New Misplaced and Correct clues earn **20 and 40 points**. Each extra clue of the same type adds **50%** or **100%** to the line multiplier. Consecutive scoring lines earn **×1, ×1.5, ×2, ×2.5, then ×3**. Dripping blood follows the selected key, and the marine’s face shows his remaining health. Each time limit has its own Kombat records.
 
