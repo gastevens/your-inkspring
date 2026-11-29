@@ -2,7 +2,7 @@
 
 Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromatic. You get six guesses to find the word. Play the daily puzzle, race a five-minute clock, or hand the cartridge to a friend and see who can keep a streak alive.
 
-**[Download Inkspring (.gbc)](Inkspring/build/Inkspring.gbc?raw=true)** · [How to play](#how-to-play)
+**[Download for Game Boy Color (.gbc)](https://github.com/gastevens/inkspring/releases/latest/download/Inkspring.gbc)** · **[Download for Analogue Pocket (.pocket)](https://github.com/gastevens/inkspring/releases/latest/download/Inkspring.pocket)** · [How to play](#how-to-play)
 
 <img src="verification/title.png" width="320" alt="Inkspring title screen with buttons for Play and the guide"> <img src="verification/scoring-rows.png" width="320" alt="The Marathon board shows 53 points and a flaming key after three scoring guesses">
 
@@ -20,6 +20,16 @@ The ROM is 256 KiB and uses MBC3 with a real-time clock and 32 KiB of battery-ba
 ### MicroSD flash cartridge
 
 Copy `Inkspring.gbc` to the microSD card of a Game Boy Color flash cartridge that supports MBC3 and battery-backed save RAM. Follow the cartridge maker’s instructions to eject and install the card. Insert the cartridge with the Chromatic powered off, turn it on and select Inkspring from the cartridge menu.
+
+## Play in a Game Boy Color emulator
+
+Open `Inkspring.gbc` in a Game Boy Color emulator. Choose Game Boy Color if it asks which system to use. Map the D-pad, **A**, **B**, **Start** and **Select** before you play. Keep the emulator’s battery-save file with the ROM so your profiles, scores and unlocks are available next time. The release is playtested in PyBoy. SameBoy is another desktop option. [SameBoy](https://sameboy.github.io/)
+
+## Play on Analogue Pocket
+
+**From the microSD card.** Create a folder named `GB Studio` at the root of the card and copy `Inkspring.pocket` into it. Eject the card from your computer, insert it into the Pocket and choose **Tools → GB Studio → Play Creations → Inkspring**. Set the date in **Settings → Local calendar** when starting a daily or weekly puzzle on a new day. [GB Studio’s Pocket guide](https://www.gbstudio.dev/docs/build#build-for-pocket)
+
+**From a Game Boy Color cartridge.** Put `Inkspring.gbc` on a compatible Game Boy Color flash cartridge with MBC3 and battery-backed RAM. Insert it with the Pocket powered off, turn it on and choose **Play Cartridge**. If your cartridge has a menu, select Inkspring there. A cartridge with a working real-time clock keeps the puzzle calendar current between sessions. [Analogue Pocket cartridge compatibility](https://www.analogue.co/pocket)
 
 ## How to play
 
@@ -59,7 +69,7 @@ Each extra new Misplaced tile adds 0.25 to the line multiplier. Each extra new C
 
 Consecutive scoring lines on the same word multiply that award again. Lines one through five earn **×1, ×1.25, ×1.5, ×1.75 and ×2**. The sixth stays at ×2. Round once to the nearest whole point, with halves rounding up. A valid guess that earns zero breaks the chain. An incomplete or unlisted guess spends no turn and leaves the chain intact.
 
-On the third scoring line, **“He's heating up!”** lights a flame around the selected key. The fourth brings **“He's on fire!”** and a taller flame. Each new puzzle starts a fresh line chain. The separate **word streak** follows your profile across modes and power cycles. Solve three words in a row for **“BOOM SHAKALAKA!”** and ten for **“FATALITY!”** The ten-word callout returns at each multiple of ten. Running out of guesses resets the word streak.
+Scoring guesses cycle through arcade commentary. In the regular modes, only the **third consecutive scoring guess** triggers **“He's heating up!”** and lights a flame around the selected key. A fourth scoring guess brings **“He's on fire!”** and a taller flame. Each new puzzle starts a fresh line chain. The separate **word streak** follows your profile across modes and power cycles. Solve three words in a row for **“BOOM SHAKALAKA!”** and ten for **“FATALITY!”** The ten-word callout returns at each multiple of ten. Running out of guesses resets the word streak.
 
 The **Scorebook** opens on Points. Press **A** to compare Words solved, and use **Left / Right** to change the mode or time limit. Daily and weekly contests bank points on each submitted line. Marathon and Time Attack keep your highest run totals.
 
@@ -90,4 +100,4 @@ The dictionary draws on SCOWL 2020.12.07. The common answer pool favors everyday
 
 The cartridge was built with GB Studio, GBVM and GBDK. The starter artwork is by Eric Provencher. [GB Studio license](Inkspring/LICENSE) · [GBVM license](licenses/GBVM-MIT.txt) · [GBDK license and linking exception](licenses/GBDK-GPL-2.0-linking-exception.txt) · [Starter artwork license](licenses/ModRetro-Starter-Art-MIT.txt)
 
-The hot-streak callouts tip their hat to Tim Kitzrow’s work on NBA Jam. [Interview with Tim Kitzrow on Gameplay](https://lawson.media/shows/gameplay/episodes/tim-kitzrow-nba-jam-boomshakalaka)
+The hot-streak callouts tip their hat to Tim Kitzrow’s work on NBA Jam. The scoring callouts draw from a [collection of NBA Jam commentary](https://lastingquotes.com/quote-collections/nba-jam-quotes/). [Interview with Tim Kitzrow on Gameplay](https://lawson.media/shows/gameplay/episodes/tim-kitzrow-nba-jam-boomshakalaka)
