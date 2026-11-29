@@ -4,7 +4,7 @@ Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromat
 
 **[Download Inkspring (.gbc)](Inkspring/build/Inkspring.gbc?raw=true)** · [How to play](#how-to-play)
 
-<img src="verification/title.png" width="320" alt="Inkspring title screen with A and Start buttons for Play and a Select button for the guide"> <img src="verification/board.png" width="320" alt="A five-letter puzzle with tile clues and the on-screen keyboard">
+<img src="verification/title.png" width="320" alt="Inkspring title screen with buttons for Play and the guide"> <img src="verification/scoring-rows.png" width="320" alt="Greg has 53 points and a flaming key after three scoring guesses in Marathon">
 
 ## Load the ROM on a Chromatic
 
@@ -25,7 +25,13 @@ Copy `Inkspring.gbc` to the microSD card of a Game Boy Color flash cartridge tha
 
 Press **A** or **Start** to play, or **Select** for the guide. Each of the four profile slots holds a name of up to eight letters and one of six icons. Choose an empty slot, enter a name with the on-screen keyboard, press **Start**, then pick an icon with **A**. The first player also sets the cartridge’s local date and time.
 
-Pick a mode and enter a five-letter word. **Mint** means the letter is in the right spot. **Gold** means it belongs somewhere else. **Slate** means there are no copies left to match. Each clue has a shape as well as a color. The cartridge accepts **17,525 guesses** and picks its answers from **2,668 words**.
+Pick a mode and enter a five-letter word. Each clue has a shape as well as a color. The cartridge accepts **17,525 guesses** and picks its answers from **2,668 words**.
+
+| Clue | Color | Meaning |
+| --- | --- | --- |
+| Misplaced | Gold | This copy of the letter belongs in a different position. |
+| Correct | Mint | This letter is in the right position. |
+| Absent | Slate | No copy remains to match this tile. An extra copy can be Absent even if another copy is Correct or Misplaced. |
 
 | Control | On the board |
 | --- | --- |
@@ -45,13 +51,32 @@ Pick a mode and enter a five-letter word. **Mint** means the letter is in the ri
 | Daily high score | Everyone plays the same sequence that day. Each win gives you the choice to play another word or save and leave. A loss ends your attempt. |
 | Weekly high score | Play a shared sequence over a Monday–Sunday week. Resume where you left off and compare scores on the cartridge. |
 
-The **Scorebook** compares all four profiles on this cartridge. It tracks daily and weekly scores, the longest marathon and separate personal bests for the three Time Attack lengths.
+### Points and streaks
 
-### Hot streaks
+Earn **10 points** for each newly discovered Misplaced letter and **20 points** for each newly Correct position. Moving a known Misplaced letter into its Correct position earns the full 20. Revealing another copy of a letter can also earn points. Repeating a clue or finding an Absent tile earns zero.
 
-The five winning tiles light up in order. On your third consecutive solve, **“He's heating up!”** appears and a flame follows the highlighted key. At four, **“He's on fire!”** brings taller flames. Every fifth solve earns **“Boomshakalaka!”** Your profile carries the streak across modes and power cycles. Six unsuccessful guesses on one puzzle put the fire out.
+Each extra new Misplaced tile adds 0.25 to the line multiplier. Each extra new Correct tile adds 0.50. Count the extras separately for each clue type and apply the combined multiplier to the whole line. For example, two new Misplaced tiles earn **25** (20 × 1.25), two new Correct tiles earn **60** (40 × 1.5), and two of each earn **105** (60 × 1.75).
 
-![The third solve lights the winning row and a flame follows the cursor onto the next puzzle](verification/streak.gif)
+Consecutive scoring lines on the same word multiply that award again. Lines one through five earn **×1, ×1.25, ×1.5, ×1.75 and ×2**. The sixth stays at ×2. Round once to the nearest whole point, with halves rounding up. A valid guess that earns zero breaks the chain. An incomplete or unlisted guess spends no turn and leaves the chain intact.
+
+On the third scoring line, **“He's heating up!”** lights a flame around the selected key. The fourth brings **“He's on fire!”** and a taller flame. Each new puzzle starts a fresh line chain. The separate **word streak** follows your profile across modes and power cycles. Solve three words in a row for **“BOOM SHAKALAKA!”** and ten for **“FATALITY!”** The ten-word callout returns at each multiple of ten. Running out of guesses resets the word streak.
+
+The **Scorebook** opens on Points. Press **A** to compare Words solved, and use **Left / Right** to change the mode or time limit. Daily and weekly contests bank points on each submitted line. Marathon and Time Attack keep your highest run totals.
+
+![Three consecutive scoring lines light a flame around the selected key](verification/streak.gif)
+
+<details>
+<summary>Secret mode — unlock and rules</summary>
+
+Solve ten words in ordinary **Time Attack** on one profile to permanently unlock **Wordle Kombat**. Wins from 5-, 10-, and 15-minute runs all count, including runs you leave early. If you upgrade an older save, the game credits the sum of that profile’s three recorded Time Attack bests, up to ten. Press **B** on the title screen while that profile is active, or choose **Wordle Kombat** from its game menu.
+
+Pick a time limit and watch the marine in the sidebar. He starts with **3 HP**. An accepted guess with five **Absent** tiles costs 1 HP. Any **Misplaced** or **Correct** tile heals 1 HP, up to 3, even if the clue earned no new points. Health carries into the next word. At zero, the run ends immediately. Rejected guesses cost neither health nor a turn.
+
+The clock runs **1.25% faster**. New Misplaced and Correct clues earn **20 and 40 points**. Each extra clue of the same type adds **50%** or **100%** to the line multiplier. Consecutive scoring lines earn **×1, ×1.5, ×2, ×2.5, then ×3**. Dripping blood follows the selected key, and the marine’s face shows his remaining health. Each time limit has its own Kombat records.
+
+![Emulator capture of the marine taking damage and healing in Wordle Kombat](verification/kombat.gif)
+
+</details>
 
 ## Credits
 
