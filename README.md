@@ -1,6 +1,6 @@
 # Inkspring
 
-Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromatic. You get six guesses to find the word. Play the daily puzzle, race a five-minute clock, or hand the cartridge to a friend and see who can keep a streak alive.
+Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromatic. You get six guesses to find the word. Play the daily puzzle, race a three-minute clock, or hand the cartridge to a friend and see who can keep a streak alive.
 
 **[Download for Game Boy Color (.gbc)](https://github.com/gastevens/your-inkspring/releases/latest/download/Inkspring.gbc)** · **[Download for Analogue Pocket (.pocket)](https://github.com/gastevens/your-inkspring/releases/latest/download/Inkspring.pocket)** · [How to play](#how-to-play)
 
@@ -48,10 +48,15 @@ Pick a mode and enter a five-letter word. Each clue has a shape as well as a col
 | Control | On the board |
 | --- | --- |
 | D-pad | Move the highlight around the keyboard. Hold a direction to repeat. |
+| D-pad tapped twice, or Select held | Turbo. Tap a direction twice and hold it, or hold **Select**. The highlight turns red and moves faster, and a timed clock runs a tenth slower, until you let go or the Turbo meter beside the keyboard empties. The meter refills on its own. |
 | A | Type the highlighted letter. After a puzzle, open the result. |
 | B | Erase the last letter. |
 | Start | Submit the word. An incomplete or unlisted word costs no guess. |
-| Select | Open the game menu. |
+| Select | Press briefly to open the game menu. Hold for Turbo. |
+
+<img src="verification/turbo-meter.gif" width="320" alt="The highlight turns red and races along the keyboard while the Turbo meter beside it drains, then refills.">
+
+Four original chiptune tracks follow the action. The title and menus, the puzzle board, a hot streak and Wordle Kombat each have their own.
 
 ## Game modes
 
@@ -61,7 +66,9 @@ The Select screen lists Daily Puzzle, Marathon and Time Attack. A fourth slot op
 | --- | --- |
 | Daily puzzle | All four profiles get the same word for the local date. You can resume an unfinished puzzle. |
 | Marathon | Solve consecutive puzzles until your first miss. Each solved puzzle adds 0.25× to the multiplier for the next puzzle. The first three puzzles use ×1, ×1.25 and ×1.5. |
-| Time Attack | Solve as many words as you can in 5, 10 or 15 minutes. You can move on after a missed word. The clock keeps running between puzzles and in the menu. |
+| Time Attack | Solve as many words as you can in 3, 5 or 10 minutes. You can move on after a missed word. The clock keeps running between puzzles and in the menu. When it runs out the music stops, a horn sounds and a basketball bounces across the screen. |
+
+<img src="verification/buzzer-ball.gif" width="320" alt="The Time Attack clock reaches zero and a basketball bounces across the board before the Time is up screen.">
 
 ### Points and streaks
 
@@ -79,7 +86,7 @@ Three consecutive guesses in Marathon score 10 points for **CRANE**, 13 for **ST
 
 ## Scorebook
 
-Open **Scorebook** from the Select screen to see the mode and time limit you last played with this profile. After a restart, the game opens a table where you have a score, if one is available. Press **Left / Right** to browse the other tables. Each table shows one personal best per player.
+Open **Scorebook** from the Select screen to see the mode and time limit you last played with this profile. After a restart, the game opens a table where you have a score, if one is available. Press **Left / Right** to browse the other tables. Each table shows one personal best per player. Saves from before the 3, 5 and 10 minute clocks keep their 5 and 10 minute records. The 15 minute tables were retired.
 
 The Daily Puzzle table shows **No solves today** and the date until a player finishes that day's word. An older save may have kept a solve count without a point total. Those entries show **Solved** with the count and **--** in the points column, below the ranked scores.
 
@@ -93,13 +100,15 @@ The Daily Puzzle table shows **No solves today** and the date until a player fin
 <details>
 <summary>Secret mode — unlock and rules</summary>
 
-Solve ten words in ordinary **Time Attack** on one profile to permanently unlock **Wordle Kombat**. Wins from 5-, 10-, and 15-minute runs all count, including runs you leave early. Press **B** on the title screen while that profile is active, or choose **Wordle Kombat** from its game menu.
+Solve ten words in ordinary **Time Attack** on one profile to permanently unlock **Wordle Kombat**. Wins from 3-, 5-, and 10-minute runs all count, including runs you leave early. Press **B** on the title screen while that profile is active, or choose **Wordle Kombat** from its game menu.
 
 <img src="verification/select-modes.png" width="652" alt="The Select screen before and after Wordle Kombat unlocks in the fourth slot">
 
 <img src="verification/wordle-kombat-unlock.gif" width="320" alt="The tenth Time Attack solve unlocks Wordle Kombat. The player presses B on the title screen to enter the new mode.">
 
-The marine starts with **4 HP**. A guess that reveals a matching letter for the first time on that puzzle restores one HP, up to four. A previously seen letter can still earn points in a new position, but it can heal only once per puzzle. A guess with five Absent tiles costs one HP. His face shows each injury. Health carries between puzzles, and reaching zero ends the run.
+The marine starts with **4 HP**. A guess that reveals a matching letter for the first time on that puzzle restores one HP, up to four. A previously seen letter can still earn points in a new position, but it can heal only once per puzzle. A guess with five Absent tiles costs one HP. His face shows each injury, and each hit shakes the screen and flashes his panel red. Health carries between puzzles, and reaching zero ends the run.
+
+<img src="verification/kombat-shake.gif" width="320" alt="An all-Absent guess shakes the screen and flashes the marine’s panel red as he loses one HP.">
 
 <img src="verification/marine-health.gif" width="672" alt="The marine’s face at four, three, two, one and zero HP">
 
