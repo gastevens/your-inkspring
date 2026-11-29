@@ -8,7 +8,9 @@ Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromat
 
 ## Load the ROM on a Chromatic
 
-The ROM is 256 KiB and uses MBC3 with a real-time clock and 32 KiB of battery-backed save RAM. The clock advances the daily puzzle while the handheld is off. If your cartridge has no working clock, set the date under **Settings → Local calendar** when you play on a new day.
+The ROM is 256 KiB and uses MBC3 with 32 KiB of save RAM. For the Daily Puzzle and Daily Scorebook to advance automatically while the Chromatic is off, use a cartridge with a working battery-backed MBC3 real-time clock (RTC). Enable RTC if your flash cartridge offers that setting.
+
+Open Inkspring’s **Settings** to see which clock it detected. **Cartridge clock** means the game detected and enabled the RTC. Inkspring starts a stopped clock automatically and keeps the local date you set if you move a save from a manual-calendar cartridge. **Manual calendar** means the date stays where you set it. Choose **Local calendar** and enter today’s date before playing on a new day. Time Attack, Wordle Kombat and Daily solve times use the game’s own timer and work with either setting.
 
 ### Rewritable Chromatic cartridge
 
@@ -23,11 +25,11 @@ Copy `Inkspring.gbc` to the microSD card of a Game Boy Color flash cartridge tha
 
 ## Play in a Game Boy Color emulator
 
-Open `Inkspring.gbc` in a Game Boy Color emulator. Choose Game Boy Color if it asks which system to use. Map the D-pad, **A**, **B**, **Start** and **Select** before you play. Keep the emulator’s battery-save file with the ROM so your profiles, scores and unlocks are available next time. The release is playtested in PyBoy. SameBoy is another desktop option. [SameBoy](https://sameboy.github.io/)
+Open `Inkspring.gbc` in a Game Boy Color emulator. Choose Game Boy Color if it asks which system to use. Enable MBC3 RTC emulation if your emulator offers that option and you want the daily calendar to advance automatically. Map the D-pad, **A**, **B**, **Start** and **Select** before you play. Keep the emulator’s battery-save file with the ROM so your profiles, scores and unlocks are available next time. The release is playtested in PyBoy. SameBoy is another desktop option. [SameBoy](https://sameboy.github.io/)
 
 ## Play on Analogue Pocket
 
-**From the microSD card.** Create a folder named `GB Studio` at the root of the card and copy `Inkspring.pocket` into it. Eject the card from your computer, insert it into the Pocket and choose **Tools → GB Studio → Play Creations → Inkspring**. Set the date in **Settings → Local calendar** when starting the daily puzzle on a new day. [GB Studio’s Pocket guide](https://www.gbstudio.dev/docs/build#build-for-pocket)
+**From the microSD card.** Create a folder named `GB Studio` at the root of the card and copy `Inkspring.pocket` into it. Eject the card from your computer, insert it into the Pocket and choose **Tools → GB Studio → Play Creations → Inkspring**. The native `.pocket` build uses the manual calendar. Set the date in **Settings → Local calendar** when starting the daily puzzle on a new day. [GB Studio’s Pocket guide](https://www.gbstudio.dev/docs/build#build-for-pocket)
 
 **From a Game Boy Color cartridge.** Put `Inkspring.gbc` on a compatible Game Boy Color flash cartridge with MBC3 and battery-backed RAM. Insert it with the Pocket powered off, turn it on and choose **Play Cartridge**. If your cartridge has a menu, select Inkspring there. A cartridge with a working real-time clock keeps the puzzle calendar current between sessions. [Analogue Pocket cartridge compatibility](https://www.analogue.co/pocket)
 
@@ -69,7 +71,7 @@ Each extra new Misplaced tile adds 0.25 to the line multiplier. Each extra new C
 
 Consecutive scoring lines on the same word multiply that award again. Lines one through five earn **×1, ×1.25, ×1.5, ×1.75 and ×2**. The sixth stays at ×2. Round once to the nearest whole point, with halves rounding up. A valid guess that earns zero breaks the chain. An incomplete or unlisted guess spends no turn and leaves the chain intact.
 
-Scoring guesses cycle through arcade commentary. In the regular modes, only the **third consecutive scoring guess** triggers **“He's heating up!”** and lights a flame around the selected key. A fourth scoring guess brings **“He's on fire!”** and a taller flame. Each new puzzle starts a fresh line chain. The separate **word streak** follows your profile across modes and power cycles. Solve three words in a row for **“BOOM SHAKALAKA!”** and ten for **“FATALITY!”** The ten-word callout returns at each multiple of ten. Running out of guesses resets the word streak.
+Scoring guesses cycle through arcade commentary. In every mode, the **third consecutive scoring guess** triggers **“He's heating up!”** and lights a flame around the selected key. A fourth scoring guess brings **“He's on fire!”** and a taller flame. Each new puzzle starts a fresh line chain. The separate **word streak** follows your profile across modes and power cycles. Solve three words in a row for **“BOOM SHAKALAKA!”** and ten for **“FATALITY!”** The ten-word callout returns at each multiple of ten. Running out of guesses resets the word streak.
 
 Three consecutive guesses in Marathon score 10 points for **CRANE**, 13 for **STARE** and 30 for **FIELD**. The third lights the selected key.
 
@@ -101,7 +103,9 @@ The marine starts with **4 HP**. A guess that reveals a matching letter for the 
 
 <img src="verification/wordle-kombat-game-over.gif" width="320" alt="Four all-Absent guesses gradually injure the marine and end the run.">
 
-The clock runs **1.25% faster**. New Misplaced and Correct clues earn **20 and 40 points**. Each extra clue of the same type adds **50%** or **100%** to the line multiplier. Consecutive scoring lines earn **×1, ×1.5, ×2, ×2.5, then ×3**. Dripping blood follows the selected key, and the marine’s face shows his remaining health. Each time limit has its own Kombat records.
+The clock runs **1.25% faster**. New Misplaced and Correct clues earn **20 and 40 points**. Each extra clue of the same type adds **50%** or **100%** to the line multiplier. Consecutive scoring lines earn **×1, ×1.5, ×2, ×2.5, then ×3**. On the third consecutive scoring guess, flames rise above the selected key while blood drips below it. A fourth scoring guess makes the flames taller. A scoreless guess or a new puzzle clears the flames. Each time limit has its own Kombat records.
+
+<img src="verification/kombat-fire.gif" width="320" alt="The third and fourth scoring guesses trigger the heating-up and on-fire callouts. Flames rise above the key while blood drips below.">
 
 ![Emulator capture of the marine taking damage and healing in Wordle Kombat](verification/kombat.gif)
 
