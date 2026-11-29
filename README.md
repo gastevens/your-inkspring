@@ -4,7 +4,7 @@ Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromat
 
 **[Download Inkspring (.gbc)](Inkspring/build/Inkspring.gbc?raw=true)** · [How to play](#how-to-play)
 
-<img src="verification/title.png" width="320" alt="Inkspring title screen with buttons for Play and the guide"> <img src="verification/scoring-rows.png" width="320" alt="Greg has 53 points and a flaming key after three scoring guesses in Marathon">
+<img src="verification/title.png" width="320" alt="Inkspring title screen with buttons for Play and the guide"> <img src="verification/scoring-rows.png" width="320" alt="The Marathon board shows 53 points and a flaming key after three scoring guesses">
 
 ## Load the ROM on a Chromatic
 
@@ -63,16 +63,16 @@ On the third scoring line, **“He's heating up!”** lights a flame around the 
 
 The **Scorebook** opens on Points. Press **A** to compare Words solved, and use **Left / Right** to change the mode or time limit. Daily and weekly contests bank points on each submitted line. Marathon and Time Attack keep your highest run totals.
 
-Greg submits **CRANE**, **STARE** and **FIELD** in Marathon. The third guess brings his total to 53 and lights the selected key.
+Three consecutive guesses in Marathon score 10 points for **CRANE**, 13 for **STARE** and 30 for **FIELD**. The third lights the selected key.
 
-<img src="verification/streak.gif" width="320" alt="Greg earns 10, 13 and 30 points on consecutive guesses. The third triggers the heating-up message and a flame around the D key.">
+<img src="verification/streak.gif" width="320" alt="The score reaches 53 on the third guess. A heating-up message appears and flames flicker around the D key.">
 
 <details>
 <summary>Secret mode — unlock and rules</summary>
 
 Solve ten words in ordinary **Time Attack** on one profile to permanently unlock **Wordle Kombat**. Wins from 5-, 10-, and 15-minute runs all count, including runs you leave early. If you upgrade an older save, the game credits the sum of that profile’s three recorded Time Attack bests, up to ten. Press **B** on the title screen while that profile is active, or choose **Wordle Kombat** from its game menu.
 
-<img src="verification/wordle-kombat-unlock.gif" width="320" alt="Greg solves his tenth Time Attack word, sees Wordle Kombat open, then presses B on the title screen to enter the new mode.">
+<img src="verification/wordle-kombat-unlock.gif" width="320" alt="The tenth Time Attack solve unlocks Wordle Kombat. The player presses B on the title screen to enter the new mode.">
 
 Pick a time limit and watch the marine in the sidebar. He starts with **3 HP**. An accepted guess with five **Absent** tiles costs 1 HP. Any **Misplaced** or **Correct** tile heals 1 HP, up to 3, even if the clue earned no new points. Health carries into the next word. At zero, the run ends immediately. Rejected guesses cost neither health nor a turn.
 
@@ -86,7 +86,7 @@ The clock runs **1.25% faster**. New Misplaced and Correct clues earn **20 and 4
 
 ## Credits
 
-Inkspring was created by Gregory Stevens. The dictionary draws on SCOWL 2020.12.07. The common answer pool favors everyday words, while the larger guess list accepts regional spellings and inflections. [SCOWL dictionary credits and permission notices](lexicon/SCOWL-Copyright.txt)
+The dictionary draws on SCOWL 2020.12.07. The common answer pool favors everyday words, while the larger guess list accepts regional spellings and inflections. [SCOWL dictionary credits and permission notices](lexicon/SCOWL-Copyright.txt)
 
 The cartridge was built with GB Studio, GBVM and GBDK. The starter artwork is by Eric Provencher. [GB Studio license](Inkspring/LICENSE) · [GBVM license](licenses/GBVM-MIT.txt) · [GBDK license and linking exception](licenses/GBDK-GPL-2.0-linking-exception.txt) · [Starter artwork license](licenses/ModRetro-Starter-Art-MIT.txt)
 
