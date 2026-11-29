@@ -79,7 +79,9 @@ Three consecutive guesses in Marathon score 10 points for **CRANE**, 13 for **ST
 
 ## Scorebook
 
-Open Scorebook from the Select screen and press **Left / Right** to change tables. Profiles rank by points.
+Open **Scorebook** from the Select screen to see the mode and time limit you last played with this profile. After a restart, the game opens a table where you have a score, if one is available. Press **Left / Right** to browse the other tables. Each table shows one personal best per player.
+
+The Daily Puzzle table shows **No solves today** and the date until a player finishes that day's word. An older save may have kept a solve count without a point total. Those entries show **Solved** with the count and **--** in the points column, below the ranked scores.
 
 | Table | How ties are settled |
 | --- | --- |
