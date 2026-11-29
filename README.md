@@ -8,7 +8,7 @@ Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromat
 
 ## Load the ROM on a Chromatic
 
-The ROM is 256 KiB and uses MBC3 with a real-time clock and 32 KiB of battery-backed save RAM. The clock advances daily and weekly puzzles while the handheld is off. If your cartridge has no working clock, set the date under **Settings → Local calendar** when you play on a new day.
+The ROM is 256 KiB and uses MBC3 with a real-time clock and 32 KiB of battery-backed save RAM. The clock advances the daily puzzle while the handheld is off. If your cartridge has no working clock, set the date under **Settings → Local calendar** when you play on a new day.
 
 ### Rewritable Chromatic cartridge
 
@@ -27,7 +27,7 @@ Open `Inkspring.gbc` in a Game Boy Color emulator. Choose Game Boy Color if it a
 
 ## Play on Analogue Pocket
 
-**From the microSD card.** Create a folder named `GB Studio` at the root of the card and copy `Inkspring.pocket` into it. Eject the card from your computer, insert it into the Pocket and choose **Tools → GB Studio → Play Creations → Inkspring**. Set the date in **Settings → Local calendar** when starting a daily or weekly puzzle on a new day. [GB Studio’s Pocket guide](https://www.gbstudio.dev/docs/build#build-for-pocket)
+**From the microSD card.** Create a folder named `GB Studio` at the root of the card and copy `Inkspring.pocket` into it. Eject the card from your computer, insert it into the Pocket and choose **Tools → GB Studio → Play Creations → Inkspring**. Set the date in **Settings → Local calendar** when starting the daily puzzle on a new day. [GB Studio’s Pocket guide](https://www.gbstudio.dev/docs/build#build-for-pocket)
 
 **From a Game Boy Color cartridge.** Put `Inkspring.gbc` on a compatible Game Boy Color flash cartridge with MBC3 and battery-backed RAM. Insert it with the Pocket powered off, turn it on and choose **Play Cartridge**. If your cartridge has a menu, select Inkspring there. A cartridge with a working real-time clock keeps the puzzle calendar current between sessions. [Analogue Pocket cartridge compatibility](https://www.analogue.co/pocket)
 
@@ -53,13 +53,13 @@ Pick a mode and enter a five-letter word. Each clue has a shape as well as a col
 
 ## Game modes
 
+The Select screen lists Daily Puzzle, Marathon and Time Attack. A fourth slot opens when the player unlocks the secret mode. Scorebook and Settings follow.
+
 | Mode | What counts |
 | --- | --- |
 | Daily puzzle | All four profiles get the same word for the local date. You can resume an unfinished puzzle. |
-| Marathon | Solve as many consecutive words as you can. Running out of guesses ends the run. |
+| Marathon | Solve consecutive puzzles until your first miss. Each solved puzzle adds 0.25× to the multiplier for the next puzzle. The first three puzzles use ×1, ×1.25 and ×1.5. |
 | Time Attack | Solve as many words as you can in 5, 10 or 15 minutes. You can move on after a missed word. The clock keeps running between puzzles and in the menu. |
-| Daily high score | Everyone plays the same sequence that day. Each win gives you the choice to play another word or save and leave. A loss ends your attempt. |
-| Weekly high score | Play a shared sequence over a Monday–Sunday week. Resume where you left off and compare scores on the cartridge. |
 
 ### Points and streaks
 
@@ -71,22 +71,35 @@ Consecutive scoring lines on the same word multiply that award again. Lines one 
 
 Scoring guesses cycle through arcade commentary. In the regular modes, only the **third consecutive scoring guess** triggers **“He's heating up!”** and lights a flame around the selected key. A fourth scoring guess brings **“He's on fire!”** and a taller flame. Each new puzzle starts a fresh line chain. The separate **word streak** follows your profile across modes and power cycles. Solve three words in a row for **“BOOM SHAKALAKA!”** and ten for **“FATALITY!”** The ten-word callout returns at each multiple of ten. Running out of guesses resets the word streak.
 
-The **Scorebook** opens on Points. Press **A** to compare Words solved, and use **Left / Right** to change the mode or time limit. Daily and weekly contests bank points on each submitted line. Marathon and Time Attack keep your highest run totals.
-
 Three consecutive guesses in Marathon score 10 points for **CRANE**, 13 for **STARE** and 30 for **FIELD**. The third lights the selected key.
 
 <img src="verification/streak.gif" width="320" alt="The score reaches 53 on the third guess. A heating-up message appears and flames flicker around the D key.">
 
+## Scorebook
+
+Open Scorebook from the Select screen and press **Left / Right** to change tables. Profiles rank by points.
+
+| Table | How ties are settled |
+| --- | --- |
+| Daily Puzzle | The quicker completed solve wins for the current date. Time spent in the pause menu counts, and the timer resumes with a saved puzzle. |
+| Marathon | Equal point totals share the same rank. |
+| Time Attack | The player who solved more words in the tied run wins. Each time limit has its own table. |
+| Wordle Kombat | The player who survived more puzzles in the tied run wins. A six-guess miss counts if the marine survives. The three time-limit tables appear when the player unlocks the mode. |
+
 <details>
 <summary>Secret mode — unlock and rules</summary>
 
-Solve ten words in ordinary **Time Attack** on one profile to permanently unlock **Wordle Kombat**. Wins from 5-, 10-, and 15-minute runs all count, including runs you leave early. If you upgrade an older save, the game credits the sum of that profile’s three recorded Time Attack bests, up to ten. Press **B** on the title screen while that profile is active, or choose **Wordle Kombat** from its game menu.
+Solve ten words in ordinary **Time Attack** on one profile to permanently unlock **Wordle Kombat**. Wins from 5-, 10-, and 15-minute runs all count, including runs you leave early. Press **B** on the title screen while that profile is active, or choose **Wordle Kombat** from its game menu.
+
+<img src="verification/select-modes.png" width="652" alt="The Select screen before and after Wordle Kombat unlocks in the fourth slot">
 
 <img src="verification/wordle-kombat-unlock.gif" width="320" alt="The tenth Time Attack solve unlocks Wordle Kombat. The player presses B on the title screen to enter the new mode.">
 
-Pick a time limit and watch the marine in the sidebar. He starts with **3 HP**. An accepted guess with five **Absent** tiles costs 1 HP. Any **Misplaced** or **Correct** tile heals 1 HP, up to 3, even if the clue earned no new points. Health carries into the next word. At zero, the run ends immediately. Rejected guesses cost neither health nor a turn.
+The marine starts with **4 HP**. A guess that reveals a matching letter for the first time on that puzzle restores one HP, up to four. A previously seen letter can still earn points in a new position, but it can heal only once per puzzle. A guess with five Absent tiles costs one HP. His face shows each injury. Health carries between puzzles, and reaching zero ends the run.
 
-<img src="verification/wordle-kombat-game-over.gif" width="320" alt="Three accepted guesses with five Absent tiles each drain the marine’s three health points and end the run.">
+<img src="verification/marine-health.gif" width="672" alt="The marine’s face at four, three, two, one and zero HP">
+
+<img src="verification/wordle-kombat-game-over.gif" width="320" alt="Four all-Absent guesses gradually injure the marine and end the run.">
 
 The clock runs **1.25% faster**. New Misplaced and Correct clues earn **20 and 40 points**. Each extra clue of the same type adds **50%** or **100%** to the line multiplier. Consecutive scoring lines earn **×1, ×1.5, ×2, ×2.5, then ×3**. Dripping blood follows the selected key, and the marine’s face shows his remaining health. Each time limit has its own Kombat records.
 
