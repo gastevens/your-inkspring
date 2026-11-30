@@ -1,6 +1,6 @@
 # Inkspring
 
-Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromatic. You get six guesses to find the word. Play the daily puzzle, race a three-minute clock, or hand the cartridge to a friend and see who can keep a streak alive.
+Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromatic. You get six guesses to find the word. Play the daily puzzle, race a three-minute clock, hand the cartridge to a friend and see who can keep a streak alive, or link two consoles and race head to head.
 
 **[Play Inkspring in your browser](https://gastevens.github.io/your-inkspring/)** · [Download for Game Boy Color (.gbc)](https://github.com/gastevens/your-inkspring/releases/latest/download/Inkspring.gbc) · [Download for Analogue Pocket (.pocket)](https://github.com/gastevens/your-inkspring/releases/latest/download/Inkspring.pocket) · [How to play](#how-to-play)
 
@@ -62,7 +62,7 @@ Four original chiptune tracks follow the action. The title and menus, the puzzle
 
 ## Game modes
 
-The Select screen lists Daily Puzzle, Marathon and Time Attack. A fourth slot opens when the player unlocks the secret mode. Scorebook and Settings follow.
+The Select screen lists Daily Puzzle, Marathon and Time Attack. A fourth slot opens when the player unlocks the secret mode. Head to head, Scorebook and Settings follow.
 
 | Mode | What counts |
 | --- | --- |
@@ -123,6 +123,16 @@ The clock runs **1.25% faster**. New Misplaced and Correct clues earn **20 and 4
 ![Emulator capture of the marine taking damage and healing in Wordle Kombat](verification/kombat.gif)
 
 </details>
+
+## Head to head
+
+Join two consoles with a link cable and choose **Head to head**. One player picks **Host a match** and sets the clock (3, 5 or 10 minutes) and the goal (first to 5, 7, 10 or 20 words). The other picks **Join a match**. Both play the same words against one clock. The first to reach the goal wins. If time runs out first, the higher score wins.
+
+A guess that earns points **shoves** your rival: the key under their cursor is typed into their guess. **B** erases it. To keep a shove from being sent by accident, **Start** submits on its second tap. Match scores stay out of the Scorebook.
+
+When the buzzer sounds, the winner picks an ending with the D-pad: **Up** rips the loser's head off, **Left** turns them into a baby, **Right** casts a rainbow, and **Down** uppercuts them into the spike pit.
+
+Head to head has been tested with two linked emulators. It has not yet been tried over a real cable.
 
 ## Credits
 
