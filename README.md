@@ -24,7 +24,7 @@ Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromat
 | Daily Puzzle | One word a day, the same for all four profiles on the cartridge. You can resume an unfinished puzzle. |
 | Marathon | Solve consecutive puzzles until your first miss. Each solved puzzle adds 0.25× to the multiplier for the next one. The first three puzzles use ×1, ×1.25 and ×1.5. |
 | Time Attack | Solve as many words as you can in 3, 5 or 10 minutes. You can move on after a missed word. The clock keeps running between puzzles and in the menu. When it runs out the music stops, a horn sounds and a basketball bounces across the screen. |
-| [Wordle Kombat](#wordle-kombat) | A timed climb with health, enemies and handicaps. It is locked on a new profile. [Unlock it](#unlock-wordle-kombat) with ten Time Attack solves or the Konami code. |
+| [Wordle Kombat](#wordle-kombat) | A timed climb with health, enemies and handicaps. It starts locked. [Unlock it](#unlock-wordle-kombat) with ten Time Attack solves or the Konami code. |
 | [Deathmatch](#deathmatch) | Two consoles, one link cable, the same words and one clock. Always available. |
 
 **Scorebook**, **Settings** and **How to play** sit below the modes on the Select screen.
@@ -82,12 +82,12 @@ Wordle Kombat is Time Attack with something to lose. You have health, every puzz
 
 ### Unlock Wordle Kombat
 
-There are two ways in. Either one unlocks the mode permanently for the active profile.
+There are two ways in. Both are permanent and saved to the cartridge.
 
-1. **Earn it.** Solve ten words in ordinary Time Attack on one profile. Wins from 3, 5 and 10 minute runs all count, including runs you leave early.
-2. **Use the Konami code.** On the title screen, enter **↑ ↑ ↓ ↓ ← → ← → B A**, then press **Start**.
+1. **Earn it.** Solve ten words in ordinary Time Attack on one profile. Wins from 3, 5 and 10 minute runs all count, including runs you leave early. This unlocks the mode for that profile.
+2. **Use the Konami code.** On the title screen, enter **↑ ↑ ↓ ↓ ← → ← → B A**, then press **Start**. This unlocks the mode for all four profiles at once.
 
-Once it is unlocked, choose **Wordle Kombat** on the Select screen, or press **B** on the title screen.
+Once it is unlocked, choose **Wordle Kombat** on the Select screen, or press **B** on the title screen to jump in as the last active player.
 
 <img src="verification/wordle-kombat-unlock.gif" width="320" alt="The tenth Time Attack solve unlocks Wordle Kombat. The player presses B on the title screen to enter the new mode.">
 
