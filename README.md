@@ -2,7 +2,9 @@
 
 Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromatic. You get six guesses to find the word. Play the daily puzzle, race a three-minute clock, or hand the cartridge to a friend and see who can keep a streak alive.
 
-**[Download for Game Boy Color (.gbc)](https://github.com/gastevens/your-inkspring/releases/latest/download/Inkspring.gbc)** · **[Download for Analogue Pocket (.pocket)](https://github.com/gastevens/your-inkspring/releases/latest/download/Inkspring.pocket)** · [How to play](#how-to-play)
+**[Play Inkspring in your browser](https://gastevens.github.io/your-inkspring/)** · [Download for Game Boy Color (.gbc)](https://github.com/gastevens/your-inkspring/releases/latest/download/Inkspring.gbc) · [Download for Analogue Pocket (.pocket)](https://github.com/gastevens/your-inkspring/releases/latest/download/Inkspring.pocket) · [How to play](#how-to-play)
+
+Press **Enter** or tap **Start** to play. Use the arrow keys to move, **Z** to choose a letter, **X** to erase, and **Enter** to submit. Profiles and scores stay in this browser.
 
 <img src="verification/title.png" width="320" alt="Inkspring title screen with buttons for Play and the guide"> <img src="verification/scoring-rows.png" width="320" alt="The Marathon board shows 53 points and a flaming key after three scoring guesses">
 
