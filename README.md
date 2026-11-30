@@ -4,9 +4,9 @@ Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromat
 
 **[Play Inkspring in your browser](https://gastevens.github.io/your-inkspring/)** · [Download for Game Boy Color (.gbc)](https://github.com/gastevens/your-inkspring/releases/latest/download/Inkspring.gbc) · [Download for Analogue Pocket (.pocket)](https://github.com/gastevens/your-inkspring/releases/latest/download/Inkspring.pocket) · [How to play](#how-to-play)
 
-Press **Enter** or tap **Start** to play. Use the arrow keys to move, **Z** to choose a letter, **X** to erase, and **Enter** to submit. Profiles and scores stay in this browser.
+Press **Enter** or tap **Start** to play. Use the arrow keys to move, **Z** to choose a letter, **X** to erase, and **Enter** to submit. Hold **Shift** for Turbo. While holding **Shift**, press **Enter** to open the game menu. On a touchscreen, hold **Select** and tap **Start**. Profiles and scores stay in this browser.
 
-<img src="verification/title.png" width="320" alt="Inkspring title screen with buttons for Play and the guide"> <img src="verification/scoring-rows.png" width="320" alt="The Marathon board shows 53 points and a flaming key after three scoring guesses">
+<img src="verification/title.png" width="320" alt="Inkspring title screen with A and Start buttons for Play"> <img src="verification/scoring-rows.png" width="320" alt="The Marathon board shows 53 points and a flaming key after three scoring guesses">
 
 ## Load the ROM on a Chromatic
 
@@ -37,7 +37,9 @@ Open `Inkspring.gbc` in a Game Boy Color emulator. Choose Game Boy Color if it a
 
 ## How to play
 
-Press **A** or **Start** to play, or **Select** for the guide. Each of the four profile slots holds a name of up to eight letters and one of six icons. Choose an empty slot, enter a name with the on-screen keyboard, press **Start**, then pick an icon with **A**. The first player also sets the cartridge’s local date and time.
+Press **A** or **Start** to play. Each of the four profile slots holds a name of up to eight letters and one of six icons. Choose an empty slot, enter a name with the on-screen keyboard, press **Start**, then pick an icon with **A**. The first player also sets the cartridge’s local date and time.
+
+Choose **How to play** at the bottom of the game-mode menu. During a puzzle, hold **Select**, press **Start**, and choose **How to play**. Your letters stay on the board when you return.
 
 Pick a mode and enter a five-letter word. Each clue has a shape as well as a color. The cartridge accepts **17,525 guesses** and picks its answers from **2,668 words**.
 
@@ -49,12 +51,12 @@ Pick a mode and enter a five-letter word. Each clue has a shape as well as a col
 
 | Control | On the board |
 | --- | --- |
-| D-pad | Move the highlight around the keyboard. Hold a direction to repeat. |
-| D-pad tapped twice, or Select held | Turbo. Tap a direction twice and hold it, or hold **Select**. The highlight turns red and moves faster, and a timed clock runs a tenth slower, until you let go or the Turbo meter beside the keyboard empties. The meter refills on its own. |
+| D-pad | Move the highlight around the keyboard. Hold a direction to repeat. Double-tap a direction and hold it for Turbo. |
 | A | Type the highlighted letter. After a puzzle, open the result. |
 | B | Erase the last letter. |
-| Start | Submit the word. An incomplete or unlisted word costs no guess. |
-| Select | Press briefly to open the game menu. Hold for Turbo. |
+| Start | Press to submit. Head to head requires two presses. An incomplete or unlisted word costs no guess. |
+| Select | Engage Turbo immediately. Hold it to move the highlight faster while the meter lasts. The solo countdown runs a tenth slower during Turbo. The meter refills on its own. |
+| Select + Start | Hold Select and press Start to open the game menu. This also works with an empty Turbo meter. |
 
 <img src="verification/turbo-meter.gif" width="320" alt="The highlight turns red and races along the keyboard while the Turbo meter beside it drains, then refills.">
 
@@ -62,7 +64,7 @@ Four original chiptune tracks follow the action. The title and menus, the puzzle
 
 ## Game modes
 
-The Select screen lists Daily Puzzle, Marathon and Time Attack. A fourth slot opens when the player unlocks the secret mode. Head to head, Scorebook and Settings follow.
+The Select screen lists Daily Puzzle, Marathon and Time Attack. A fourth slot opens when the player unlocks the secret mode. Head to head, Scorebook, Settings and How to play follow.
 
 | Mode | What counts |
 | --- | --- |
@@ -128,7 +130,7 @@ The clock runs **1.25% faster**. New Misplaced and Correct clues earn **20 and 4
 
 Join two consoles with a link cable and choose **Head to head**. One player picks **Host a match** and sets the clock (3, 5 or 10 minutes) and the goal (first to 5, 7, 10 or 20 words). The other picks **Join a match**. Both play the same words against one clock. The first to reach the goal wins. If time runs out first, the higher score wins.
 
-A guess that earns points **shoves** your rival: the key under their cursor is typed into their guess. **B** erases it. To keep a shove from being sent by accident, **Start** submits on its second tap. Match scores stay out of the Scorebook.
+A guess that earns points **shoves** your rival: the key under their cursor is typed into their guess. **B** erases it. To keep a shove from being sent by accident, **Start** submits on its second tap. Hold **Select** and press **Start** to open the game menu. The match clock keeps running in the menu and the guide. Match scores stay out of the Scorebook.
 
 When the buzzer sounds, the winner picks an ending with the D-pad: **Up** rips the loser's head off, **Left** turns them into a baby, **Right** casts a rainbow, and **Down** uppercuts them into the spike pit.
 
