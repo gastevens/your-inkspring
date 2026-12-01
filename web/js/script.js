@@ -187,7 +187,10 @@ async function startInkspring() {
   const config = await fetch("gbstudio.json");
   if (!config.ok) throw new Error("Could not load the game settings.");
   webConfig = { ...DEFAULT_WEB_CONFIG, ...await config.json() };
-  const [module, rom] = await Promise.all([Binjgb(), fetch(webConfig.rom)]);
+  const [module, rom] = await Promise.all([
+    Binjgb(),
+    fetch(webConfig.rom, { cache: "no-cache" }),
+  ]);
   if (!rom.ok) throw new Error("Could not download the game ROM.");
   const romBuffer = await rom.arrayBuffer();
   Audio.ctx = new AudioContext();

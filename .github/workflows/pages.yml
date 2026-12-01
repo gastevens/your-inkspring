@@ -9,8 +9,6 @@ on:
       - "licenses/**"
       - "lexicon/SCOWL-Copyright.txt"
       - "Inkspring/LICENSE"
-  release:
-    types: [published]
   workflow_dispatch:
 
 permissions:

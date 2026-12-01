@@ -1,0 +1,20 @@
+name: Update browser player on release
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  deploy-from-main:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      # Pages accepts deployments from main. A release event runs on its tag.
+      - name: Start the Pages workflow on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main
