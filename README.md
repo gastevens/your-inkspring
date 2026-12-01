@@ -1,6 +1,6 @@
 # Inkspring
 
-Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromatic. It starts as a quiet daily puzzle: six guesses to find the word. Keep scoring and it gets louder. Keys catch fire, an announcer starts shouting, and two more modes wait behind the calm ones: **Wordle Kombat**, a climb up a mountain of enemies, and **Deathmatch**, a link-cable duel with rockets, keycards and a finishing move.
+Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromatic. It starts as a quiet daily puzzle: six guesses to find the word. Keep scoring and it gets louder. Keys catch fire, an announcer starts shouting, and two more modes wait behind the calm ones: **Wordle Kombat**, a climb up a mountain of enemies, and **Deathmatch**, a duel with rockets, keycards and a finishing move. In **v1.8.0**, you can take on a computer rival on one handheld or in the browser.
 
 **[Play Inkspring in your browser](https://gastevens.github.io/your-inkspring/)** · [Download for Game Boy Color (.gbc)](https://github.com/gastevens/your-inkspring/releases/latest/download/Inkspring.gbc) · [Download for Analogue Pocket (.pocket)](https://github.com/gastevens/your-inkspring/releases/latest/download/Inkspring.pocket)
 
@@ -25,7 +25,7 @@ Inkspring is a five-letter word game for Game Boy Color and the ModRetro Chromat
 | Marathon | Solve consecutive puzzles until your first miss. Each solved puzzle adds 0.25× to the multiplier for the next one. The first three puzzles use ×1, ×1.25 and ×1.5. |
 | Time Attack | Solve as many words as you can in 3, 5 or 10 minutes. You can move on after a missed word. The clock keeps running between puzzles and in the menu. When it runs out the music stops, a horn sounds and a basketball bounces across the screen. |
 | [Wordle Kombat](#wordle-kombat) | A timed climb with health, enemies and handicaps. It starts locked. [Unlock it](#unlock-wordle-kombat) with ten Time Attack solves or the Konami code. |
-| [Deathmatch](#deathmatch) | Two consoles, one link cable, the same words and one clock. Always available. |
+| [Deathmatch](#deathmatch) | Race the computer on Easy, Normal or Hard, or play a friend over a link cable. Always available. |
 
 **Scorebook**, **Settings** and **How to play** sit below the modes on the Select screen.
 
@@ -58,7 +58,9 @@ Pick a mode and enter a five-letter word. The cartridge accepts **17,525 guesses
 
 <img src="verification/turbo-meter.gif" width="320" alt="The highlight turns red and races along the keyboard while the Turbo meter beside it drains, then refills.">
 
-Four original chiptune tracks follow the action. The title and menus, the puzzle board, a hot streak and Wordle Kombat each have their own.
+Four original chiptune tracks follow the action. The title and menus, the puzzle board, a hot streak and Wordle Kombat each have their own. In **Settings**, press **A** on **Sound** to cycle through all sound, no music, no effects and off.
+
+Each profile sees a controls card the first time it starts Daily Puzzle, Marathon or Time Attack. Open **How to play** to revisit the controls. Ending a run that cannot be resumed, giving up a Deathmatch and choosing **Erase profile** each ask for a second press of **A**. Erasing a profile also clears its scores.
 
 ## Points and streaks
 
@@ -70,7 +72,7 @@ Earn **10 points** for each newly discovered Misplaced letter and **20 points** 
 
 **Commentary.** Scoring guesses cycle through arcade callouts. The third consecutive scoring guess triggers **“He's heating up!”** and lights a flame around the selected key. The fourth brings **“He's on fire!”** and a taller flame. Each new puzzle starts a fresh chain.
 
-**Word streak.** A separate streak follows your profile across modes and power cycles. Solve three words in a row for **“BOOM SHAKALAKA!”** and ten for **“FATALITY!”**, which returns at every multiple of ten. Running out of guesses resets it.
+**Word streak.** A separate streak follows your profile across modes and power cycles. Look for **“BOOM SHAKALAKA!”** at three solves, **“CAN'T MISS!”** at five and **“OUT OF HIS MIND!”** at seven. At ten you get **“FATALITY!”**, which returns at every multiple of ten. Running out of guesses resets the streak.
 
 In Marathon, **CRANE**, **STARE** and **FIELD** score 10, 13 and 30 points here. The third lights the selected key.
 
@@ -93,7 +95,7 @@ Once it is unlocked, choose **Wordle Kombat** on the Select screen, or press **B
 
 ### Health
 
-You start with **4 HP**, shown as four red lamps. A guess with five Absent tiles costs one HP. A guess that reveals a matching letter for the first time on that puzzle restores one, up to four. A letter you have already seen can still earn points in a new position, but it heals only once per puzzle. Health carries between puzzles, and reaching zero ends the run.
+You start with **4 HP**, shown as four red lamps. A guess with five Absent tiles costs one HP. A guess that reveals a matching letter for the first time on that puzzle restores one, up to four. A letter you have already seen can still earn points in a new position, but it heals only once per puzzle. Health carries between puzzles. At zero HP the enemy uppercuts you onto the spikes while the game counts your final score.
 
 ### The climb
 
@@ -112,7 +114,7 @@ Squares higher up fight under a handicap, named on the ticker when the square op
 | 5 | Fast clock: half as fast again. |
 | 6 | No Turbo. |
 | 7 | Five guesses and no healing. |
-| 8, the summit | Five guesses, heavy hits and a fast clock. |
+| 8, the summit | Face **THE EDITOR** with five guesses and a fast clock. The keyboard hides its clues. Your submitted rows still show them. |
 
 Past the summit a new mountain begins. Each mountain climbed adds one handicap to every square: first the fast clock, then five guesses, then heavy hits.
 
@@ -126,9 +128,9 @@ The score panel is a pinball display. Lamps show the enemy's health and your own
 
 ## Deathmatch
 
-Join two consoles with a link cable and choose **Deathmatch** on both. One player picks **Host a match** and sets the clock (3, 5 or 10 minutes) and the goal (first to 5, 7, 10 or 20 words). The other picks **Join a match**. Both play the same words against one clock.
+**Against the computer.** Choose **Deathmatch → Computer rival**. Set **Time** to 3, 5 or 10 minutes and **First to** to 5, 7, 10 or 20 words. On **Skill**, press **Left / Right** to choose **Easy**, **Normal** or **Hard**. Press **A** to fight. Higher skills guess faster and fire weapons more often. Land a shove to delay the rival's next guess.
 
-**Both consoles need the same version of Inkspring.** Different versions will not link.
+**Against a friend.** Connect two consoles running the same version of Inkspring with a link cable. Choose **Deathmatch** on both. One player selects **Host a match** and sets the clock and word goal. The other selects **Join a match**. Both players get the same words and share one clock.
 
 ### Winning
 
@@ -179,11 +181,13 @@ When the buzzer sounds, the winner picks an ending with the D-pad.
 
 Hold **Select** and press **Start** for the game menu. The match clock keeps running in the menu and the guide. Match scores stay out of the Scorebook.
 
-Deathmatch has been tested with two linked emulators. It has not yet been tried over a real cable. The browser version cannot link.
+Two-player Deathmatch has been tested with linked emulators. A physical link-cable match still needs a playtest. In the browser, choose **Computer rival** for a solo match.
 
 ## Scorebook
 
 Open **Scorebook** from the Select screen. It opens on the mode and time limit you last played with this profile. After a restart, it looks for a table where you have a score. Press **Left / Right** to browse the other tables. Each table shows one personal best per player.
+
+Past the last table, your profile's **Stats** page shows your longest word streak, words solved and missed, and how often you solved on guesses one through six.
 
 | Table | How ties are settled |
 | --- | --- |
@@ -193,6 +197,8 @@ Open **Scorebook** from the Select screen. It opens on the mode and time limit y
 | Wordle Kombat | The player who survived more puzzles in the tied run wins. A six-guess miss counts if you survive it. The three time-limit tables appear when the mode is unlocked. |
 
 The Daily Puzzle table shows **No solves today** and the date until a player finishes that day's word. Saves from before the 3, 5 and 10 minute clocks keep their 5 and 10 minute records. The 15 minute tables were retired. An older save may have kept a solve count without a point total. Those entries show **Solved** with the count and **--** for points, below the ranked scores.
+
+At the end of Marathon, Time Attack or Wordle Kombat, the game counts out your words or kills, the percentage of guessed letters that earned a clue, guesses or time used, and points. Reach the mode's par score and the **Par** line turns gold. The last line shows your personal best. Press **A** to skip the count.
 
 ## Get the game running
 
