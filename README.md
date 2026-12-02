@@ -120,10 +120,10 @@ Set the clock (3, 5 or 10 minutes) and the goal (first to 5, 7, 10 or 20 words).
 <img src="verification/deathmatch/card.png" width="320" alt="An orange keycard frames the A key on the keyboard."> <img src="verification/deathmatch/door.png" width="320" alt="The card sits in the corner of the score panel and an orange door frames the B key.">
 
 - **Five health.** <img src="verification/art/deathmatch-health.png" alt="Five health lamps"> Each weapon hit takes one. The fifth is fatal.
-- **Finish it.** The winner picks the ending with the D-pad. What each direction does is yours to find out.
+- **Finish it.** When the match ends, the two fighters face each other on the bridge and the screen says nothing. The winner has five seconds to find an ending.
 
 <details>
-<summary>Spoiler: the four endings</summary>
+<summary>Spoiler: the endings</summary>
 
 | <img src="verification/art/button-dpad.png" alt="D-pad"> | Ending | |
 | :---: | --- | --- |
@@ -131,6 +131,7 @@ Set the clock (3, 5 or 10 minutes) and the goal (first to 5, 7, 10 or 20 words).
 | **Down** | Spike pit | <img src="verification/endings/spike-pit.gif" width="320" alt="An uppercut sends the loser over the rail and onto the spikes. FATALITY."> |
 | **Left** | Baby | <img src="verification/endings/baby.gif" width="320" alt="The loser turns into a baby. BABALITY."> |
 | **Right** | Rainbow | <img src="verification/endings/rainbow.gif" width="320" alt="A rainbow arcs over both fighters. FRIENDSHIP."> |
+| Nothing for five seconds | Victory | <img src="verification/endings/victory.gif" width="320" alt="Nobody presses anything. VICTORY! flashes at the top and both fighters stay standing, the loser still seeing stars."> |
 
 </details>
 
