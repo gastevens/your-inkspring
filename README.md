@@ -10,13 +10,14 @@ Five letters, six guesses. Then the announcer shows up, the keyboard catches fir
 
 ## What's inside
 
-- **Daily Puzzle.** One word a day, shared by four profiles on the cartridge.
+- **Daily Puzzle.** One word a day, shared by four profiles on the cartridge. Pick the day yourself with Left and Right, so a cartridge without a clock never gets stuck.
 - **Marathon.** Keep solving until you miss. Every solve raises the multiplier.
 - **Time Attack.** 3, 5 or 10 minutes. A horn and a bouncing basketball call time.
 - **Wordle Kombat.** Climb a mountain of enemies with four health and a fast clock. Hidden until you [unlock it](#wordle-kombat).
 - **Deathmatch.** Duel the computer or a friend over a link cable, with rockets, keycards and a finishing move.
 - **Arcade commentary.** “He's heating up!” “He's on fire!” “BOOM SHAKALAKA!”
 - **Turbo**, four original chiptune tracks, a Scorebook, a stats page and a few secrets.
+- **Edition badges.** The title screen collects them as you find the game's [secrets](#secrets).
 
 ## How to play
 
@@ -43,6 +44,10 @@ In the browser: arrow keys, **Z** for A, **X** for B, **Enter** for Start, **Shi
 Score on consecutive guesses and the chain multiplies the line again, from ×1 up to ×2. The third scoring guess in a row brings **“He's heating up!”** and sets the key on fire. The fourth brings **“He's on fire!”**
 
 Solve words back to back for the streak callouts: **“BOOM SHAKALAKA!”** at three, **“CAN'T MISS!”** at five, **“OUT OF HIS MIND!”** at seven and **“FATALITY!”** at ten.
+
+Beside the board, your score rolls up on an LCD strip in the mode's color. A letter tile marks your guess and a bolt marks your streak.
+
+<img src="verification/sidebar-score.gif" width="320" alt="Time Attack with the clock in a coral header. Each scoring guess rolls the digits on the LCD strip up to the new total.">
 
 When a run ends, the game counts out your tally against a par score. Beat par and the line turns gold. The **Scorebook** keeps one best per player per table, and its last page shows your stats.
 
@@ -96,6 +101,14 @@ If a shove keeps sending your guess early, set **Settings → Start** to two tap
 ## Secrets
 
 Some profile names change who you play as in Wordle Kombat and Deathmatch. There are six. We're not saying which.
+
+The cartridge also keeps score of what you've found. Three badges get slapped over the title logo, and they stay for good:
+
+- **Tournament Edition** for giving a profile one of the secret names.
+- **BFG Edition** for winning a Deathmatch, against a friend or the computer.
+- **Ultimate Edition** for opening Wordle Kombat.
+
+<img src="verification/edition-badges.png" width="320" alt="The title screen with three badges over the logo: a red Tournament Edition banner, steel BFG Edition letters and a gold Ultimate Edition medallion.">
 
 ## Get it running
 
