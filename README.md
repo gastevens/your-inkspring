@@ -31,6 +31,10 @@ Guess a five-letter word. Each clue has its own shape as well as its color.
 | :---: | :---: | :---: |
 | **Correct**<br>Right letter, right place | **Misplaced**<br>Right letter, wrong place | **Absent**<br>Not in the word |
 
+**Black and white.** Set **Settings → Screen** to **B&W** and the whole game is drawn in grays. The clues still stand apart by how dark the tile is: a letter not in the word is pale with a faded letter, a letter in the wrong place is mid gray, and a letter in the right place is black with a white letter.
+
+<img src="verification/black-and-white/color-vs-black-and-white.png" width="656" alt="Four screens in color above the same four in black and white: the title, the mode list, Settings with the Screen row, and a Marathon board where the clues are told apart by shade.">
+
 The game accepts 17,525 guesses and draws answers from 2,668 everyday words.
 
 | Button | On the board |
@@ -62,6 +66,8 @@ Score on consecutive guesses and the chain multiplies the line again, from ×1 u
 
 Solve words back to back for the streak callouts: **“BOOM SHAKALAKA!”** at three, **“CAN'T MISS!”** at five, **“OUT OF HIS MIND!”** at seven and **“FATALITY!”** at ten.
 
+The announcer has no recorded voice. Each of his lines is sung as a short melody with the rhythm and rise and fall of the words. He calls every scoring guess (“Count it!” “Nothing but ink!”), the streak callouts and the fatality, and he has a few words for a guess that scores nothing (“Puts up a brick!”).
+
 Beside the board, your score rolls up on an LCD strip in the mode's color.
 
 <img src="verification/sidebar-score.gif" width="320" alt="Time Attack with the clock in a coral header. Each scoring guess rolls the digits on the LCD strip up to the new total."> <img src="verification/modes/turbo.gif" width="320" alt="Turbo. The cursor turns red and races across the keyboard while the meter drains.">
@@ -86,6 +92,7 @@ After that, press **B** on the title screen or pick it from the mode list.
 | <img src="verification/art/kombat-health.png" alt="Four health lamps, three lit red"> | **Four health.** A guess with no clues costs one. A newly found letter gives one back. Lose all four and the enemy returns the favor. |
 | <img src="verification/art/enemy-lamps.png" alt="Five yellow enemy lamps"> | **Every puzzle is an enemy.** Each letter you lock in knocks out one of its five lamps. Solve the word for the fatality: the splits, a low punch, and a fall onto the spikes. |
 
+- **Hits land.** Losing health whites the screen out for an instant, washes it red for a third of a second, shakes it and draws a grunt from the marine. In black and white the wash is white.
 - **Eight squares to the summit.** Each one adds a handicap: no healing, five guesses, heavy hits, a faster clock, no Turbo.
 - **The boss.** **THE EDITOR** waits at the top with a dark keyboard that shows no clues.
 - **Bigger numbers.** Clues pay double, and chains run to ×3 on a pinball score panel.
@@ -107,7 +114,7 @@ Set the clock (3, 5 or 10 minutes) and the goal (first to 5, 7, 10 or 20 words).
 
 <img src="verification/deathmatch/shove.gif" width="656" alt="Two consoles side by side. A scoring guess on one types an unwanted letter into the other player's row.">
 
-- **Shove.** Every scoring guess types a stray letter into your rival's row.
+- **Shove.** Every scoring guess types a stray letter into your rival's row. It swings in with a thud and makes your score panel glow.
 - **Keycards and doors.** A closed frame on a key is a card. Play that letter to pocket it. An arch in the same color is a door. Play it to fire.
 
 | Color | Card | Door | Weapon | Effect on your rival |
@@ -160,7 +167,7 @@ The cartridge also keeps score of what you've found. Three badges get slapped ov
 - **Emulator.** Open `Inkspring.gbc` as a Game Boy Color game and keep its save file. Playtested in PyBoy. [SameBoy](https://sameboy.github.io/) works too.
 - **Analogue Pocket.** Copy `Inkspring.pocket` to a `GB Studio` folder on the microSD card, then open **Tools → GB Studio → Play Creations**. [GB Studio's Pocket guide](https://www.gbstudio.dev/docs/build#build-for-pocket)
 
-The ROM is 256 KiB, MBC3 with 32 KiB of save RAM. With a real-time clock on the cartridge the Daily Puzzle rolls over by itself. Without one, and on the Pocket build, set the date under <img src="verification/art/mode-settings.png" alt="Settings icon"> **Settings → Local calendar**. **Settings** also has sound options and profile tools.
+The ROM is 256 KiB, MBC3 with 32 KiB of save RAM. With a real-time clock on the cartridge the Daily Puzzle rolls over by itself. Without one, and on the Pocket build, set the date under <img src="verification/art/mode-settings.png" alt="Settings icon"> **Settings → Local calendar**. **Settings** also has sound options, the black and white screen and profile tools, and shows the version number in its heading.
 
 <img src="verification/calendar.gif" width="320" alt="Settings, Local calendar. The year, month and day are stepped with the D-pad and saved with A.">
 
